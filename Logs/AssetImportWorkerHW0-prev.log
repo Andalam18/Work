@@ -1,0 +1,878 @@
+Built from '6000.6/staging' branch; Version is '6000.6.11f1 (34837772f4f8) revision 3441527'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'pt' Physical Memory: 16253 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-14T00:57:27Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW0
+-projectPath
+C:/Users/andal/Workshop 1
+-logFile
+Logs/AssetImportWorkerHW0.log
+-srvPort
+51986
+-parentPid
+22188
+-analyticsCloudUserId
+anonymous
+-analyticsCloudProjectId
+0825b19c-2be7-4116-94e7-2591c2d563b1
+-analyticsLocalProjectId
+e959de32331bad04fa4b3fd89e0b4e2c
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+f387146744194e0d5e9d14fdfe3047d4adf69947
+-cbmMachineId
+M9SDdnfw9ewxz286VlfFbzpJ3s0=
+-licensingIpc
+LicenseClient-andal
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+5
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/andal/Workshop 1
+C:/Users/andal/Workshop 1
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [8240]  Target information:
+
+Player connection [8240]  * "[IP] 192.168.1.73 [Port] 0 [Flags] 2 [Guid] 379281190 [EditorId] 379281190 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-B31VA4O) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8240] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8240] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: b2d0a18dc4e760bbdcadeb21cfddcf56
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Active build profile path: `Assets/Settings/Build Profiles/Web.asset`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `m_BuildTarget`, value `20`
+Got setting from build profile YAML, name `m_Subtarget`, value `0`
+Refreshing native plugins compatible for Editor in 2.80 ms, found 3 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/andal/Workshop 1/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:          NVIDIA
+    VRAM:            12115 MB
+    App VRAM Budget: 11347 MB
+    Driver:          32.0.16.1088
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56932
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003440 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.620 seconds
+Domain Reload Profiling: 1531ms
+	BeginReloadAssembly (278ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (108ms)
+	LoadAllAssembliesAndSetupDomain (493ms)
+		LoadAssemblies (269ms)
+		TypeCache.Refresh (340ms)
+			TypeCache.ScanAssembly (320ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (622ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (139ms)
+			ProcessInitializeOnLoadAttributes (114ms)
+			ProcessInitializeOnLoadMethodAttributes (221ms)
+Initializing Unity extensions:
+[Licensing::Module] Connecting to the Unity Licensing Client...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-andal" at "2026-12-14T00:57:30.7273373Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 12060, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              b489690a453e480f9ff68982350c35ef
+  Correlation Id:          a273fef6bc78be09269a55722515f405
+  External correlation Id: 741345308914600885
+  Machine Id:              M9SDdnfw9ewxz286VlfFbzpJ3s0=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-andal" (connect: 0.00s, validation: 0.00s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-andal-notifications" at "2026-12-14T00:57:30.8003663Z"
+[Licensing::Module] The re-connection attempt was successful.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872922650505-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Got setting from build profile YAML, name `m_Development`, value `0`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.761 seconds
+Domain Reload Profiling: 1811ms
+	BeginReloadAssembly (269ms)
+		DisableScriptedObjects (19ms)
+		CreateAndSetChildDomain (37ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (78ms)
+	LoadAllAssembliesAndSetupDomain (676ms)
+		LoadAssemblies (399ms)
+		TypeCache.Refresh (167ms)
+			TypeCache.ScanAssembly (149ms)
+		AnalyzeDomain (55ms)
+			BuildScriptInfoCaches (48ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (762ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (121ms)
+			ProcessInitializeOnLoadAttributes (264ms)
+			ProcessInitializeOnLoadMethodAttributes (62ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4654 unused Assets / (5.8 MB). Loaded Objects now: 5589.
+Memory consumption went from 299.1 MB to 293.3 MB.
+Total: 7.965700 ms (FindLiveObjects: 1.077700 ms CreateObjectMapping: 0.405000 ms MarkObjects: 5.203800 ms  DeleteObjects: 1.039400 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.9 MB). Loaded Objects now: 5589.
+Memory consumption went from 294.1 MB to 291.1 MB.
+Total: 5.600700 ms (FindLiveObjects: 0.579900 ms CreateObjectMapping: 0.198100 ms MarkObjects: 4.318100 ms  DeleteObjects: 0.307300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:07.8346004Z
+  Time since last request: 119502.43636680000054 seconds.
+  importAddress: GUID: 05fd6b783af43bc488056570ebc34d58 - Path: Assets/Assets/Materials/tile_nebula_green_dff 1.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 05fd6b783af43bc488056570ebc34d58 - Path: Assets/Assets/Materials/tile_nebula_green_dff 1.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 05fd6b783af43bc488056570ebc34d58' -> (Import Result ID: '4b0c76416fe7d6295a59a4128bf79f94') in 0.138 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6839c67ec08fe37d8343c77da351a812 DependenciesID=3423dc858441eac18c67006d12bd8821 StaticDependenciesID=4fc8b53eb95d2a7cdd62163cd919c123 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.0229433Z
+  Time since last request: 0.0363795 seconds.
+  importAddress: GUID: 1f9353629defb3c40afed84fae62d605 - Path: Assets/ProjectSettings/AudioManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1f9353629defb3c40afed84fae62d605 - Path: Assets/ProjectSettings/AudioManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1f9353629defb3c40afed84fae62d605' -> (Import Result ID: '908fff20bc9f839d4c7def57cf44d585') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cc6d8ff7f7df25ded8af97326fd2d402 DependenciesID=ca40f98d5400bae6f6a34cbb8c8dccf7 StaticDependenciesID=2faaa0e708783ae2c1ec933265c5892c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.0411355Z
+  Time since last request: 0.0016951 seconds.
+  importAddress: GUID: 63fbf5e23499c674c886703d4803604c - Path: Assets/ProjectSettings/QualitySettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 63fbf5e23499c674c886703d4803604c - Path: Assets/ProjectSettings/QualitySettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 63fbf5e23499c674c886703d4803604c' -> (Import Result ID: 'c279dff30b661e4f9a6f8cfdf52bb943') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=72e73cb46d71436ebd49f10af992dcc5 DependenciesID=8ead31394c6c9f9a72e5254e525c7151 StaticDependenciesID=ddf5b9681ab24927e409917d54fe9c84 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.0553894Z
+  Time since last request: 0.0005537 seconds.
+  importAddress: GUID: 8595138ae3d6e474c9348ad60d1c8291 - Path: Assets/ProjectSettings/UnityConnectSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8595138ae3d6e474c9348ad60d1c8291 - Path: Assets/ProjectSettings/UnityConnectSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8595138ae3d6e474c9348ad60d1c8291' -> (Import Result ID: 'fdc2367d94eb6e2501f771464d714d69') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55e10ae63f573723c7590858d2e590b1 DependenciesID=bacf1ea216b53f3b1f8e060ec4cc94e3 StaticDependenciesID=de24269eefb00ccbc09fe3d34aaab9a9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.0725673Z
+  Time since last request: 0.0012506 seconds.
+  importAddress: GUID: 2c0108afadbd4b9439222245ea58e52b - Path: Assets/UserSettings/Search.settings - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2c0108afadbd4b9439222245ea58e52b - Path: Assets/UserSettings/Search.settings - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2c0108afadbd4b9439222245ea58e52b' -> (Import Result ID: '9912b6bf5061d2f9acc43616f96c6626') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b93779cdb168fc3487d9c7e56c794df DependenciesID=62bb2542909f14701e3214504df761b3 StaticDependenciesID=d6111b6016a3c86897bf44fb11c7b4db 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.0895267Z
+  Time since last request: 0.0008558 seconds.
+  importAddress: GUID: de1ba4e29dc945c4899bd476572117fe - Path: Assets/Packages/packages-lock.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: de1ba4e29dc945c4899bd476572117fe - Path: Assets/Packages/packages-lock.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: de1ba4e29dc945c4899bd476572117fe' -> (Import Result ID: 'ae374b97dca2ee8c16469c47404dbcd7') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3411dd171a2a6015bfd7864110b9c32 DependenciesID=393909ea5bdb591c2e3ca298b139bab7 StaticDependenciesID=d6943eb128bbdfbaedf9c9b3f5124641 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.1031728Z
+  Time since last request: 0.0010241 seconds.
+  importAddress: GUID: 223164588e2cd6440b2132b53bd660ca - Path: Assets/ProjectSettings - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 223164588e2cd6440b2132b53bd660ca - Path: Assets/ProjectSettings - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 223164588e2cd6440b2132b53bd660ca' -> (Import Result ID: '4c622c52d8839ba2cb73f16f85645da1') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=340aedbd1da0b4b27ba920ddc10d41eb DependenciesID=30fdb02414ede59038b286ca264463fe StaticDependenciesID=2314a2b1f8703e4f473af6b1f96189db 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.1212173Z
+  Time since last request: 0.000963 seconds.
+  importAddress: GUID: 71be54fe0641b6442adf95ba29b9cb05 - Path: Assets/ProjectSettings/ProjectVersion.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 71be54fe0641b6442adf95ba29b9cb05 - Path: Assets/ProjectSettings/ProjectVersion.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 71be54fe0641b6442adf95ba29b9cb05' -> (Import Result ID: '36ccfd78247e35c5fa04fad691736c68') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ac5ae973e9f49e010efbc5b795712a8 DependenciesID=fe9713ba0e03dae5f223ae0234ed8a81 StaticDependenciesID=f255724603ea04adaf5dc87fc2156cae 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.1366658Z
+  Time since last request: 0.0009287 seconds.
+  importAddress: GUID: 65f3f1daa89491d42bf3d5dd93ed6b99 - Path: Assets/Logs/Packages-Update.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 65f3f1daa89491d42bf3d5dd93ed6b99 - Path: Assets/Logs/Packages-Update.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 65f3f1daa89491d42bf3d5dd93ed6b99' -> (Import Result ID: '2cfe3bf82148016191c912991c8dfb09') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c9fc3c02461968b5881af674bec00f96 DependenciesID=3829ec225bcc00ad52b427bdc047ad13 StaticDependenciesID=dcd174b5b56566271ba952e626623369 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.1497819Z
+  Time since last request: 0.0006266 seconds.
+  importAddress: GUID: d41cd7db025006243a6253b38632feeb - Path: Assets/Packages/manifest.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d41cd7db025006243a6253b38632feeb - Path: Assets/Packages/manifest.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d41cd7db025006243a6253b38632feeb' -> (Import Result ID: '2a4fc413e59178b0a1bddfe0d48bf843') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6cb365df0cda07d55bd1586d67e65047 DependenciesID=98c7761b7a8617c030b33cfa21801880 StaticDependenciesID=a657a6e2ad4aff72caf8f5fa8abc5d1c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.1629537Z
+  Time since last request: 0.0010419 seconds.
+  importAddress: GUID: 0e1461f7f46a59e48be0efca0c1cf8ad - Path: Assets/ProjectSettings/GraphicsSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0e1461f7f46a59e48be0efca0c1cf8ad - Path: Assets/ProjectSettings/GraphicsSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0e1461f7f46a59e48be0efca0c1cf8ad' -> (Import Result ID: '07898ea0d71734cf09ec87671ad1c660') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=12918c56d2de59894c219347e753cf2f DependenciesID=65db2c737221769366d3ac8c79967f5e StaticDependenciesID=c88c43654365a20aec3b5516760bc6ce 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.1766772Z
+  Time since last request: 0.0004053 seconds.
+  importAddress: GUID: 04ec03f717a53784f938063965f98dcd - Path: Assets/ProjectSettings/TagManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 04ec03f717a53784f938063965f98dcd - Path: Assets/ProjectSettings/TagManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 04ec03f717a53784f938063965f98dcd' -> (Import Result ID: '0f5f493a0e866e816169843a207e1a74') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=83cc268984a73875376f87cd7513ea49 DependenciesID=ddb77592ed6e331b364b83c4baadfe06 StaticDependenciesID=e5b115358ed413635296da32f7650217 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.1947245Z
+  Time since last request: 0.0010045 seconds.
+  importAddress: GUID: 5fa50448e43b2d843a90bd44dd5464c5 - Path: Assets/ProjectSettings/NavMeshAreas.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5fa50448e43b2d843a90bd44dd5464c5 - Path: Assets/ProjectSettings/NavMeshAreas.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5fa50448e43b2d843a90bd44dd5464c5' -> (Import Result ID: '5edf9d13063f8bc69e5e8cc3b4dddfd7') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ddfbcb1035090df1aefcef77b56174cb DependenciesID=f93f07faad87c6ac7068660128d76144 StaticDependenciesID=5afbe6393ccdb0a3e105a8e372c575c9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.2091131Z
+  Time since last request: 0.0011026 seconds.
+  importAddress: GUID: 443e3e4cfb75e4d44a6be4b8d0244a72 - Path: Assets/ProjectSettings/Physics2DSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 443e3e4cfb75e4d44a6be4b8d0244a72 - Path: Assets/ProjectSettings/Physics2DSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 443e3e4cfb75e4d44a6be4b8d0244a72' -> (Import Result ID: '718d96ab492e1b252de9d9f9af341253') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63a03d0e5e72aa97e4179f1b7927574a DependenciesID=54e607a34146bdf05fd23bae3550fbd8 StaticDependenciesID=2be6363f11df34d541cba3f58173d6d5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.2245858Z
+  Time since last request: 0.0013065 seconds.
+  importAddress: GUID: 02b756421c4fe2345bc64fba6db09ad6 - Path: Assets/ProjectSettings/ProjectSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 02b756421c4fe2345bc64fba6db09ad6 - Path: Assets/ProjectSettings/ProjectSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 02b756421c4fe2345bc64fba6db09ad6' -> (Import Result ID: '58da624af4cbb5c5531d7a90fedd1198') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=42e0f576c264271e822200cb010e29a8 DependenciesID=3457a39d6d5f46edbce1729045c0e9af StaticDependenciesID=855f30a389f9a7ea2ce49fb702f0fb0a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.2397344Z
+  Time since last request: 0.0008964 seconds.
+  importAddress: GUID: 5df93ccf82268aa45850c4e2c968f881 - Path: Assets/Logs/UDS-Service.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5df93ccf82268aa45850c4e2c968f881 - Path: Assets/Logs/UDS-Service.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5df93ccf82268aa45850c4e2c968f881' -> (Import Result ID: '9b1e8c73d0be80c8fc46b883017b80cd') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f826dccafc9d63266cbf63e8fcc3d6f8 DependenciesID=f1131935949c9bfc31c09117d231ac84 StaticDependenciesID=87982ce21929c360fcd16c7789ec700d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.255526Z
+  Time since last request: 0.0007918 seconds.
+  importAddress: GUID: aa3a6973540e4d240850ad85503c9ac8 - Path: Assets/ProjectSettings/DynamicsManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: aa3a6973540e4d240850ad85503c9ac8 - Path: Assets/ProjectSettings/DynamicsManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: aa3a6973540e4d240850ad85503c9ac8' -> (Import Result ID: '052db99923694a818919ff1f669c3371') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9eb708d254e98090755c0569d9eddd70 DependenciesID=810544d480068592e06631f027c78503 StaticDependenciesID=b18f9aefc305ac550f57f9d1b8e13ae9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.2738179Z
+  Time since last request: 0.000651 seconds.
+  importAddress: GUID: 2375de843171004498d66507ff882857 - Path: Assets/ProjectSettings/MemorySettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2375de843171004498d66507ff882857 - Path: Assets/ProjectSettings/MemorySettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2375de843171004498d66507ff882857' -> (Import Result ID: '13efb35b2efd71eda1c19efe8c541131') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a8c3c7476c8996cae0a07171283036fd DependenciesID=f1388fc3b61abc3feb0a80031942ea83 StaticDependenciesID=c8f54b4d68c817e1239b8ffebbdcde27 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.2888681Z
+  Time since last request: 0.001255 seconds.
+  importAddress: GUID: 43f6654d987ea904598d624763c23003 - Path: Assets/Temp - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 43f6654d987ea904598d624763c23003 - Path: Assets/Temp - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 43f6654d987ea904598d624763c23003' -> (Import Result ID: 'd137cf0b3fffb1fd9ea3e126f12b9542') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f027d50df6350b985da78becc5afff7a DependenciesID=c6aa1e413da1af528eda8885dc16474c StaticDependenciesID=6aa7ebc8bd0fedaa9419b8f8183eb142 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.3023811Z
+  Time since last request: 0.0003567 seconds.
+  importAddress: GUID: e27269cf6e1e5b541968d5eb5828eecf - Path: Assets/Assets/Materials/tile_nebula_green_dff 2.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e27269cf6e1e5b541968d5eb5828eecf - Path: Assets/Assets/Materials/tile_nebula_green_dff 2.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e27269cf6e1e5b541968d5eb5828eecf' -> (Import Result ID: '55cdd28b5f3929948de49f098ba95e3a') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=06324f0f00a2628f21f040cff44f7d1b DependenciesID=764c4791505337761ea35659db741f4a StaticDependenciesID=cf787b203568a2b35763e4b25a2b25a4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.32223Z
+  Time since last request: 0.0013033 seconds.
+  importAddress: GUID: 00283d7f718b6ea458af7ac7a23fed65 - Path: Assets/Settings/Build Profiles/Web.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 00283d7f718b6ea458af7ac7a23fed65 - Path: Assets/Settings/Build Profiles/Web.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 00283d7f718b6ea458af7ac7a23fed65' -> (Import Result ID: 'b2dba4e07c0459b1f1278aeda64f05db') in 0.103 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c8b2a2d0feb19c19cd82656982b9fcd6 DependenciesID=3dd062de879098e8506526d87ec01cf3 StaticDependenciesID=d55017acddcb7d12aa9e5cb045ff0e54 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.4407328Z
+  Time since last request: 0.0034001 seconds.
+  importAddress: GUID: f54b156c86999754ba293abfbb3ea362 - Path: Assets/ProjectSettings/EditorSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f54b156c86999754ba293abfbb3ea362 - Path: Assets/ProjectSettings/EditorSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f54b156c86999754ba293abfbb3ea362' -> (Import Result ID: '64617ad7edba29ec948373366c5c730b') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9865248789e7a8a3ade6f5fffa12966 DependenciesID=873cecd19b7231833b85746e34041af4 StaticDependenciesID=05e812e48630375e6e0c5749d3179b00 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.4552959Z
+  Time since last request: 0.0009947 seconds.
+  importAddress: GUID: 0bb8f8dd38495354c89e66be715c04aa - Path: Assets/Logs/Editor-UDS.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0bb8f8dd38495354c89e66be715c04aa - Path: Assets/Logs/Editor-UDS.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0bb8f8dd38495354c89e66be715c04aa' -> (Import Result ID: 'a2ea2c06d71e95dcf47c13090fb993c4') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2859c9545ab8d0b7da710ef761f83ea8 DependenciesID=14fdc6f52dda399bf29b7f3250a70bc7 StaticDependenciesID=f138e119f16aa0e85ca7ab58cdd6f029 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.4704679Z
+  Time since last request: 0.0004365 seconds.
+  importAddress: GUID: c0bd2624904a13b4393302b7d795e662 - Path: Assets/ProjectSettings/PhysicsCoreProjectSettings2D.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c0bd2624904a13b4393302b7d795e662 - Path: Assets/ProjectSettings/PhysicsCoreProjectSettings2D.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c0bd2624904a13b4393302b7d795e662' -> (Import Result ID: 'a59859fd1804dfec59be222add313448') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f875e73078f4750bd4765b8dab102b83 DependenciesID=248af5822f5e462426db7622353264ae StaticDependenciesID=fb0cd9532d8faf1a2c631fa17a1f6748 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.4841242Z
+  Time since last request: 0.0009856 seconds.
+  importAddress: GUID: 61fb46f002d32a74fb1e4043c40268ce - Path: Assets/ProjectSettings/PresetManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 61fb46f002d32a74fb1e4043c40268ce - Path: Assets/ProjectSettings/PresetManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 61fb46f002d32a74fb1e4043c40268ce' -> (Import Result ID: 'efb676cfbe32c6a55874c14914da4f0a') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fb80e5d53df201b2f141724584358fcf DependenciesID=ecd04a4fd7bd4cffbb8b23f11e41a63e StaticDependenciesID=06e331e0e770306aafd3b56b0ce62992 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.4976591Z
+  Time since last request: 0.0008537 seconds.
+  importAddress: GUID: 27c410fe3574def41b875ac5dd024051 - Path: Assets/Logs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 27c410fe3574def41b875ac5dd024051 - Path: Assets/Logs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 27c410fe3574def41b875ac5dd024051' -> (Import Result ID: 'd7c7583c0d49eb4a1c83679952d340d7') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b7eb8d9a2e93765f9779732566761ebe DependenciesID=1dfd3d4920b6d8130234e9154bb4bc9b StaticDependenciesID=e45e0e1348229943af1b308fe0fa0d24 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.5128442Z
+  Time since last request: 0.0009663 seconds.
+  importAddress: GUID: 6ab0dcfb9730a7e4c944f8ab60880ba6 - Path: Assets/workshop1.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6ab0dcfb9730a7e4c944f8ab60880ba6 - Path: Assets/workshop1.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6ab0dcfb9730a7e4c944f8ab60880ba6' -> (Import Result ID: '9583f32b2b01094dfeb62117a0846c15') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae620912f1c755e6c27094371d62b55b DependenciesID=cf06ff116f796766a258440c83182e20 StaticDependenciesID=fc28060f3b2f9647cb1ffecc1279e6d4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.5260274Z
+  Time since last request: 0.0012095 seconds.
+  importAddress: GUID: 57b61aa1f94cd5142b949d3488c32260 - Path: Assets/Packages - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 57b61aa1f94cd5142b949d3488c32260 - Path: Assets/Packages - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 57b61aa1f94cd5142b949d3488c32260' -> (Import Result ID: '21293125e2bc516c19bc6397d66d69a7') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a3483b26dcba8582a8ceeea07a82a399 DependenciesID=2dc3c8b1052ddb687c99fc81e650ab09 StaticDependenciesID=516c7b7e34d3c28d12119133cf07b394 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.5397448Z
+  Time since last request: 0.0007184 seconds.
+  importAddress: GUID: baf9742e930c05f4fb693530fbf01229 - Path: Assets/Logs/Editor.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: baf9742e930c05f4fb693530fbf01229 - Path: Assets/Logs/Editor.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: baf9742e930c05f4fb693530fbf01229' -> (Import Result ID: '516ee67a55ae61461ac4654b38e63552') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4a13bb068d6d57115a9f3e225c7f5d5 DependenciesID=041d60b2231fa9dd2a2a7241dc81e989 StaticDependenciesID=126b8a5272469c402f595c03cb6ca95c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.5542978Z
+  Time since last request: 0.00103 seconds.
+  importAddress: GUID: a133c9419d652064c9faf622ab78cea3 - Path: Assets/ProjectSettings/EditorBuildSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a133c9419d652064c9faf622ab78cea3 - Path: Assets/ProjectSettings/EditorBuildSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a133c9419d652064c9faf622ab78cea3' -> (Import Result ID: 'db5cfeec0b510959b97bc0fa70db98dd') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2697c0c79e8c70edb23500ac1c2e3186 DependenciesID=16fddf64c12ee6566d0240939699d873 StaticDependenciesID=b584adfff77f091c6a419c13f602fffc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.5684794Z
+  Time since last request: 0.0016623 seconds.
+  importAddress: GUID: 239f12c47090e6645ae82ccec4eccf06 - Path: Assets/workshop2.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 239f12c47090e6645ae82ccec4eccf06 - Path: Assets/workshop2.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 239f12c47090e6645ae82ccec4eccf06' -> (Import Result ID: 'f7b1b7fc21ac3dc421381e528682bc1c') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f35d6d84e87c1c208075c2371d4f4a9b DependenciesID=eaa94855d06389035e7fde30046ad058 StaticDependenciesID=391835ba39c39644aa947fc1001d9b85 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.5828621Z
+  Time since last request: 0.0009013 seconds.
+  importAddress: GUID: b8edc9df17d30264d991a2d560e51997 - Path: Assets/ProjectSettings/MultiplayerManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b8edc9df17d30264d991a2d560e51997 - Path: Assets/ProjectSettings/MultiplayerManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b8edc9df17d30264d991a2d560e51997' -> (Import Result ID: '00f4b5741c949688f853c1028b72e2bc') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c36b4bd49adbe7b2084e51f16d624445 DependenciesID=bc20c0b1565ca44f1efdc4140b22e091 StaticDependenciesID=bb19f67ff234f4df9a132a1a038bc909 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.5985632Z
+  Time since last request: 0.001011 seconds.
+  importAddress: GUID: 956f73ddbc0e90a4f93fc1d3c6ff4762 - Path: Assets/ProjectSettings/VFXManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 956f73ddbc0e90a4f93fc1d3c6ff4762 - Path: Assets/ProjectSettings/VFXManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 956f73ddbc0e90a4f93fc1d3c6ff4762' -> (Import Result ID: 'fc5f0aed526bcf44374030971eb66832') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b59f2e1a8821e09576074e49eb92a875 DependenciesID=d6bfa8b825971acc5520303b2116a130 StaticDependenciesID=ea6ff67936f3736312d71bfbbba79076 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.6142497Z
+  Time since last request: 0.0006661 seconds.
+  importAddress: GUID: 75fb7e94f2cc8d4418e14ecaa08b3bdf - Path: Assets/UserSettings/EditorUserSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 75fb7e94f2cc8d4418e14ecaa08b3bdf - Path: Assets/UserSettings/EditorUserSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 75fb7e94f2cc8d4418e14ecaa08b3bdf' -> (Import Result ID: '5e43b0840e3d5e6192a18fa95856e6a9') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9ba68b288487ec7248d670fcb3636436 DependenciesID=54c44702e6609c2002a96a9c4de32d51 StaticDependenciesID=ccd31eb8270c67c422bb3ae30c142b85 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.6274886Z
+  Time since last request: 0.0005488 seconds.
+  importAddress: GUID: ace02c97d2732aa40aa0b52ae530625f - Path: Assets/ProjectSettings/ClusterInputManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ace02c97d2732aa40aa0b52ae530625f - Path: Assets/ProjectSettings/ClusterInputManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ace02c97d2732aa40aa0b52ae530625f' -> (Import Result ID: 'e0d7068bcaad43d7532133da17c98233') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=146dcd43ef1df474abfc380cf9abed9b DependenciesID=61de6e1bd3c780e7b8085ce755c134ee StaticDependenciesID=d13e47c3d4c79d3cbecf69c54a130b77 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.64185Z
+  Time since last request: 0.0005597 seconds.
+  importAddress: GUID: e6766d2977cc80844be19c18b1708d0a - Path: Assets/ProjectSettings/TimeManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e6766d2977cc80844be19c18b1708d0a - Path: Assets/ProjectSettings/TimeManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e6766d2977cc80844be19c18b1708d0a' -> (Import Result ID: '1c9c843d882c66a6a8c0a289217bbccd') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c54aa6f2f2ed1c2b509793e066f13c4d DependenciesID=9f4234b6a60ed426012926329adc79fb StaticDependenciesID=0fe2e41f85fee2ac347b6dbbf4343a88 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.6573267Z
+  Time since last request: 0.0011658 seconds.
+  importAddress: GUID: 164c1a9a274f83046befdb56857dd734 - Path: Assets/UserSettings - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 164c1a9a274f83046befdb56857dd734 - Path: Assets/UserSettings - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 164c1a9a274f83046befdb56857dd734' -> (Import Result ID: '6b4fadf52880dbf15eddcd27d6e77b08') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61a56166bd77772132df211bb1bd1514 DependenciesID=2b80df91254b701a10c6aa85f887a39f StaticDependenciesID=de549afd13c604e6231bcb287291f722 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.6722831Z
+  Time since last request: 0.0008404 seconds.
+  importAddress: GUID: cb07e1475b9d8be49ad1b06d8f47f3ec - Path: Assets/ProjectSettings/VersionControlSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: cb07e1475b9d8be49ad1b06d8f47f3ec - Path: Assets/ProjectSettings/VersionControlSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: cb07e1475b9d8be49ad1b06d8f47f3ec' -> (Import Result ID: '17bf06f18d1f07c372be82d129e47fec') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c33d0b51607583b93876827a4f7c2c2 DependenciesID=ef0f1802ccb1305ce084b863ba72027b StaticDependenciesID=aa7b984a251b2f0839e1ab004725ddef 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T00:58:08.6854503Z
+  Time since last request: 0.0003802 seconds.
+  importAddress: GUID: 8e6877bc4b699ce4dbc3047ff8cd9fb5 - Path: Assets/ProjectSettings/InputManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8e6877bc4b699ce4dbc3047ff8cd9fb5 - Path: Assets/ProjectSettings/InputManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8e6877bc4b699ce4dbc3047ff8cd9fb5' -> (Import Result ID: '8e2d87d6f7c53eb0b7f326e39739bafb') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=21a2ede70cb5fb472ae5a6ee7b8c33a8 DependenciesID=ce14d12f00265b0f5d1fd38bd65859c1 StaticDependenciesID=2649580be27341b2e5f7eecffb95d12c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

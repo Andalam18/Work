@@ -1,0 +1,982 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 11464)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 24824)
+VBCSCompiler prewarm took 38.13 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.11f1 (34837772f4f8) revision 3441527'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-andal" at "2026-12-14T00:57:21.1223867Z"
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'pt' Physical Memory: 16253 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-14T00:57:21Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Unity.exe
+-projectpath
+C:\Users\andal\Workshop 1
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-andal
+-hubSessionId
+12806f3b-a5c9-42d6-bccd-aa48f20f33d5
+-accessToken
+gm5punJ4zEuMQ9vT0fbByuCA4KdivZ2mGQXpDEc7lBE006f
+Successfully changed project path to: C:\Users\andal\Workshop 1
+C:/Users/andal/Workshop 1
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [28536]  Target information:
+
+Player connection [28536]  * "[IP] 192.168.1.73 [Port] 55505 [Flags] 2 [Guid] 220626115 [EditorId] 220626115 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-B31VA4O) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [28536] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [28536] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 12060, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              3258e27df0cc4ffe8bd64978380b6a33
+  Correlation Id:          a273fef6bc78be09269a55722515f405
+  External correlation Id: 4030538952216683744
+  Machine Id:              M9SDdnfw9ewxz286VlfFbzpJ3s0=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-andal" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-andal-notifications" at "2026-12-14T00:57:21.184335Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token gm5punJ4zE...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872922650505-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.07s
+[Package Manager] Connected to IPC stream "Upm-22188" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: b2d0a18dc4e760bbdcadeb21cfddcf56
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/andal/Workshop 1Active build profile path: `Assets/Settings/Build Profiles/Web.asset`
+Unity Data Store running and initialised
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `m_BuildTarget`, value `20`
+Got setting from build profile YAML, name `m_Subtarget`, value `0`
+Refreshing native plugins compatible for Editor in 8.61 ms, found 0 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/andal/Workshop 1/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 3060
+[D3D12 Device Filter] Driver Version: 32.0.16.1088
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 12115 MB
+[D3D12 Device Filter] Processor Count: 12
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:          NVIDIA
+    VRAM:            12115 MB
+    App VRAM Budget: 11347 MB
+    Driver:          32.0.16.1088
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56188
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002952 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.741 seconds
+Domain Reload Profiling: 1334ms
+	BeginReloadAssembly (146ms)
+		CreateAndSetChildDomain (15ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (81ms)
+	LoadAllAssembliesAndSetupDomain (340ms)
+		LoadAssemblies (124ms)
+		TypeCache.Refresh (226ms)
+			TypeCache.ScanAssembly (212ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (742ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (130ms)
+			ProcessInitializeOnLoadAttributes (93ms)
+			ProcessInitializeOnLoadMethodAttributes (290ms)
+[Licensing::Client] Successfully resolved entitlement details
+Got setting from build profile YAML, name `Color Space`, value `1`
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 56 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.14.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96)
+    com.unity.ide.rider@3.1.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.28 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.1 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.searcher@4.9.5 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.render-pipelines.universal@dd3d9560a6c5)
+    com.unity.ugui@2.6.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.ugui@94a7352bff9c)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.render-pipelines.core@8e1845564a47)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.shadergraph@807b608040c3)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.test-framework@1.8.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.collections@c70d71c1212e)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\andal\Workshop 1\Library\PackageCache\com.unity.test-framework.performance@816c370aad5b)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.03 seconds
+Detected Library folder embedded in an asset folder. Did you copy a project into this project? Use "Export Package" to move assets between projects. You need to remove the following Library folder from your project: Assets/Library. Until then it will be ignored but have a negative performance impact.
+'Assets/Logs/Editor.log' Amount of processed bytes '16783' does not match file size '5195'
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/andal/Workshop 1
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 0s452ms
+[633/802    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.41 seconds), 1 items updated, 802 evaluated
+AssetDatabase: script compilation time: 0.984478s
+Begin MonoManager ReloadAssembly
+Total cache size 73367332
+Total cache size after purge 73367332, took 00:00:00.1711790
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Importing 'GUID: 223164588e2cd6440b2132b53bd660ca - Path: Assets/ProjectSettings' with importer (DefaultImporter)
+Imported 'GUID: 223164588e2cd6440b2132b53bd660ca' -> (Import Result ID: '77bc9631e5be08ec9e45bd9d6d0d36ad') in 0.015 seconds [static dependencies only]. Details - ImportResultOutputID=ab298813cced32974df45f1810cdc642 DependenciesID=d6fd2b8bcf29e78ebd8cf98c294db3fb StaticDependenciesID=31e9076f681e658a8308a808cf83893f 
+Importing 'GUID: 43f6654d987ea904598d624763c23003 - Path: Assets/Temp' with importer (DefaultImporter)
+Imported 'GUID: 43f6654d987ea904598d624763c23003' -> (Import Result ID: '508dcc878a22abb50f31cee4f0c86699') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=d2f72ba12707b2e8a799b5dd2c272f1c DependenciesID=bf9f56a20ebcc1b48087b5e2971ed04a StaticDependenciesID=765a15b6716aa51de74eb61d920a3175 
+Importing 'GUID: 164c1a9a274f83046befdb56857dd734 - Path: Assets/UserSettings' with importer (DefaultImporter)
+Imported 'GUID: 164c1a9a274f83046befdb56857dd734' -> (Import Result ID: 'ce2b40d9aa23b73158ff385ccff5e018') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=b087ee5a526fdbe749eaa1693c2967cc DependenciesID=d1a23f967828af44c9412ecef0ebf0ff StaticDependenciesID=25e4683f43ebf2ebbaa89b44743f564b 
+Importing 'GUID: 27c410fe3574def41b875ac5dd024051 - Path: Assets/Logs' with importer (DefaultImporter)
+Imported 'GUID: 27c410fe3574def41b875ac5dd024051' -> (Import Result ID: 'f4af4572afac3abf6193e55a045cb23e') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=22852d6f87fb64c438d0e9f7ddc399c5 DependenciesID=3f255a8e791e79106c86ad9f11252318 StaticDependenciesID=44e47739ce229eb50d984f048da062ad 
+Importing 'GUID: 57b61aa1f94cd5142b949d3488c32260 - Path: Assets/Packages' with importer (DefaultImporter)
+Imported 'GUID: 57b61aa1f94cd5142b949d3488c32260' -> (Import Result ID: 'ce007d71c86a4789aba7ac0d5efb1106') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=dea8ac53423dbfcbb7a4dae4e9996121 DependenciesID=7e62fe027773d47c578462b76419acc4 StaticDependenciesID=9737384d6c6629ddb8061a5a0fb52d51 
+Importing 'GUID: 1b059d1c2224cde42bfe8f07e61636cb - Path: Assets/Temp/Burst' with importer (DefaultImporter)
+Imported 'GUID: 1b059d1c2224cde42bfe8f07e61636cb' -> (Import Result ID: '076206e08f415795960c54ab50e4720f') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=c3e73655baa346687d9e9e1a98ed542c DependenciesID=7236127e42931c444cf808aad5628eab StaticDependenciesID=05fbf096e838ee86e0db810f17d8ec3d 
+Importing 'GUID: a8a92669d8b4f7d47ae7debe94251472 - Path: Assets/Temp/Burst/burst-aoteha4utzp.w4a' with importer (DefaultImporter)
+Imported 'GUID: a8a92669d8b4f7d47ae7debe94251472' -> (Import Result ID: 'e30ae974c72938cc7c7a2ff5f9d7a918') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=41aaa1027b6dbcc97a9a206f65aee36e DependenciesID=51f4cde66e98e5e24bc6773354728dbe StaticDependenciesID=55f4c9feb7aa730472469636c8c07764 
+Refreshing native plugins compatible for Editor in 2.87 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.087 seconds
+Domain Reload Profiling: 2281ms
+	BeginReloadAssembly (353ms)
+		DisableScriptedObjects (88ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (84ms)
+	LoadAllAssembliesAndSetupDomain (730ms)
+		LoadAssemblies (412ms)
+		TypeCache.Refresh (160ms)
+			TypeCache.ScanAssembly (145ms)
+		AnalyzeDomain (66ms)
+			BuildScriptInfoCaches (61ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (1088ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (155ms)
+			ProcessInitializeOnLoadAttributes (361ms)
+			ProcessInitializeOnLoadMethodAttributes (67ms)
+			AfterProcessingInitializeOnLoad (14ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Starting new worker id: 0 with log in C:/Users/andal/Workshop 1/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.015 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.002 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+An infinite import loop has been detected. The following Assets were imported multiple times, but no changes to them have been detected. Please check if any custom code is trying to import them:
+Assets/ProjectSettings/QualitySettings.asset(modified date 2026-12-14T00:52:08.791008Z)
+Assets/ProjectSettings/AudioManager.asset(modified date 2026-12-14T00:52:08.7859739Z)
+Assets/ProjectSettings/ProjectVersion.txt(modified date 2026-12-14T00:51:56.5038176Z)
+Assets/Logs/Editor-UDS.log(modified date 2026-12-14T00:52:08.6673577Z)
+Assets/UserSettings/EditorUserSettings.asset(modified date 2026-12-14T00:52:08.8231509Z)
+Assets/ProjectSettings/MemorySettings.asset(modified date 2026-12-14T00:52:08.8104853Z)
+Assets/ProjectSettings/DynamicsManager.asset(modified date 2026-12-14T00:52:08.7895015Z)
+Assets/ProjectSettings/VersionControlSettings.asset(modified date 2026-12-14T00:52:08.8084844Z)
+Assets/Logs/Packages-Update.log(modified date 2026-12-14T00:52:10.6585009Z)
+Assets/ProjectSettings/ClusterInputManager.asset(modified date 2026-12-14T00:52:08.8034431Z)
+Assets/ProjectSettings/ProjectSettings.asset(modified date 2026-12-14T00:52:08.8485252Z)
+Assets/ProjectSettings/GraphicsSettings.asset(modified date 2026-12-14T00:52:10.6055705Z)
+Assets/ProjectSettings/EditorSettings.asset(modified date 2026-12-14T00:52:08.7950475Z)
+Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e(modified date 2026-12-14T00:52:16.3853079Z)
+Assets/ProjectSettings/NavMeshAreas.asset(modified date 2026-12-14T00:52:08.7964068Z)
+Assets/ProjectSettings/PresetManager.asset(modified date 2026-12-14T00:52:08.8049557Z)
+Assets/Temp/UnityLockfile(modified date 2026-12-14T00:51:56.1611415Z)
+Assets/ProjectSettings/UnityConnectSettings.asset(modified date 2026-12-14T00:52:08.8019207Z)
+Assets/Logs/UDS-Service.log(modified date 2026-12-14T00:52:08.7017624Z)
+Assets/ProjectSettings/EditorBuildSettings.asset(modified date 2026-12-14T00:52:08.7930134Z)
+Assets/Packages/packages-lock.json(modified date 2026-12-14T00:52:16.2683146Z)
+Assets/ProjectSettings/InputManager.asset(modified date 2026-12-14T00:52:08.7382953Z)
+Assets/Logs/Editor.log(modified date 2026-12-14T00:52:17.4468781Z)
+Assets/ProjectSettings/PhysicsCoreProjectSettings2D.asset(modified date 2026-12-14T00:52:08.813081Z)
+Assets/ProjectSettings/VFXManager.asset(modified date 2026-12-14T00:52:08.8064765Z)
+Assets/ProjectSettings/MultiplayerManager.asset(modified date 2026-12-14T00:52:08.8114869Z)
+Assets/ProjectSettings/TimeManager.asset(modified date 2026-12-14T00:52:08.787503Z)
+Assets/UserSettings/Search.settings(modified date 2026-12-14T00:52:10.227766Z)
+Assets/ProjectSettings/Physics2DSettings.asset(modified date 2026-12-14T00:52:08.798415Z)
+Assets/Packages/manifest.json(modified date 2026-12-14T00:52:10.6368101Z)
+Assets/ProjectSettings/TagManager.asset(modified date 2026-12-14T00:52:08.7392615Z)
+Refreshing native plugins compatible for Editor in 2.44 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=3fa6d08f7ff0b0b4bbc31c0786ff460c): Total: 4.771 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=7 (actual=15, local cache=18446744073709551608, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=1894 ms
+		Asset DB Callback time: managed=488 ms, native=52 ms
+		Scripting: domain reloads=1, domain reload time=1278 ms, compile time=988 ms, other=64 ms
+		Project Asset Count: scripts=1103, non-scripts=2211
+		Asset File Changes: new=38, changed=41, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 42.126ms
+	ApplyChangesToAssetFolders: 1.222ms
+	Scan: 252.843ms
+	Collect global state as custom dependencies: 28.635ms
+	OnSourceAssetsModified: 0.846ms
+	CategorizeScriptCompilationAssets: 28.354ms
+	ProcessAssetsWithTransientArtifactChanges: 59.955ms
+	CategorizeAssets: 95.528ms
+	CompileScripts: 988.438ms
+	ImportOutOfDateAssets: 1207.857ms (1098.151ms without children)
+		ImportManagerImport: 63.307ms (4.648ms without children)
+			UpdateCategorizedAssets: 0.186ms
+		ReloadNativeAssets: 0.358ms
+		UnloadImportedAssets: 5.225ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 3.711ms
+		InitializingProgressBar: 0.087ms
+		ImportSchedulerStart: 37.005ms
+	PostProcessAllAssets: 499.185ms
+		VersionControlSettings.HiddenFilePostprocess 3.183ms
+		XRBuildSystem.XRAssetImported 0.777ms
+		BlockShaderImporter.PostprocessAllAssets 0.085ms
+		PostProcessCallbackCreateDeferredMaterials 0.073ms
+		SpeedTreeImporter.PostprocessAllAssets 0.068ms
+		AssemblyValidation.PostprocessAllAssets 0.061ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.056ms
+		ShaderAssetModifiedCallback 0.055ms
+		MonoPostProcessAllAssets: 485.839ms
+			SyncVS.PostprocessSyncProject 249.723ms
+			AssetPostprocessor.OnPostprocessAllAssets 131.324ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 28.738ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 20.957ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.529ms
+			AssetChangedListener.OnPostprocessAllAssets 7.068ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.303ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.831ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.707ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.636ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.667ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.107ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.992ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.962ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.918ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.853ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.841ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.661ms
+			PostProcessor.OnPostprocessAllAssets 0.597ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.558ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.542ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.525ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.445ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.408ms
+			AssetEvents.OnPostprocessAllAssets 0.397ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.386ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.291ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.287ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.257ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.220ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.195ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.163ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.122ms
+	PostAssetChangesProfiler: 6.119ms
+	UnloadStreamsBegin: 2.032ms
+	GenerateScriptTypeHashes: 2.842ms
+	GenerateScriptTypeSerializationHashes: 5.132ms
+	Untracked: 1549.727ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Scanning for USB devices : 3.613ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Workshop 1
+Error while opening specified scene "workshop2.unity":
+ Scene file not found: 'workshop2.unity'.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+UnityEditor.EditorApplication:Internal_RestoreLastOpenedScenes ()
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout C:\Users\andal\Workshop 1\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/andal/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+<RI> Initializing input.
+Using Windows.Gaming.Input
+[Project] Loading completed in 9.569 seconds
+	Project init time: 				8.047 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.283 seconds
+		Asset Database init time: 		0.415 seconds
+		Global illumination init time: 	0.002 seconds
+		Assemblies load time: 			1.392 seconds
+		Unity extensions init time: 	0.019 seconds
+		Asset Database refresh time: 	4.771 seconds
+	Scene opening time: 			1.248 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797209850481,"processId":22188,"projectLoad":9.5691229,"projectInit":8.0471738,"templateInit":0.0,"packageManagerInit":0.2828613,"assetDatabaseInit":0.4145355,"globalIlluminationInit":0.0024468,"assembliesLoad":1.3915873,"unityExtensionsInit":0.0187482,"assetDatabaseRefresh":4.7714287,"sceneOpening":1.2476687}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797209850481,"processId":22188,"editorVersion":"6000.6.11f1 (34837772f4f8)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Worker ready: AssetImportWorkerHW0 0
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+An infinite import loop has been detected. The following Assets were imported multiple times, but no changes to them have been detected. Please check if any custom code is trying to import them:
+Assets/ProjectSettings/QualitySettings.asset(modified date 2026-12-14T00:52:08.791008Z)
+Assets/ProjectSettings/AudioManager.asset(modified date 2026-12-14T00:52:08.7859739Z)
+Assets/ProjectSettings/ProjectVersion.txt(modified date 2026-12-14T00:51:56.5038176Z)
+Assets/Logs/Editor-UDS.log(modified date 2026-12-14T00:52:08.6673577Z)
+Assets/UserSettings/EditorUserSettings.asset(modified date 2026-12-14T00:52:08.8231509Z)
+Assets/ProjectSettings/MemorySettings.asset(modified date 2026-12-14T00:52:08.8104853Z)
+Assets/ProjectSettings/DynamicsManager.asset(modified date 2026-12-14T00:52:08.7895015Z)
+Assets/ProjectSettings/VersionControlSettings.asset(modified date 2026-12-14T00:52:08.8084844Z)
+Assets/Logs/Packages-Update.log(modified date 2026-12-14T00:52:10.6585009Z)
+Assets/ProjectSettings/ClusterInputManager.asset(modified date 2026-12-14T00:52:08.8034431Z)
+Assets/ProjectSettings/ProjectSettings.asset(modified date 2026-12-14T00:52:08.8485252Z)
+Assets/ProjectSettings/GraphicsSettings.asset(modified date 2026-12-14T00:52:10.6055705Z)
+Assets/ProjectSettings/EditorSettings.asset(modified date 2026-12-14T00:52:08.7950475Z)
+Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e(modified date 2026-12-14T00:52:16.3853079Z)
+Assets/ProjectSettings/NavMeshAreas.asset(modified date 2026-12-14T00:52:08.7964068Z)
+Assets/ProjectSettings/PresetManager.asset(modified date 2026-12-14T00:52:08.8049557Z)
+Assets/Temp/UnityLockfile(modified date 2026-12-14T00:51:56.1611415Z)
+Assets/ProjectSettings/UnityConnectSettings.asset(modified date 2026-12-14T00:52:08.8019207Z)
+Assets/Logs/UDS-Service.log(modified date 2026-12-14T00:52:08.7017624Z)
+Assets/ProjectSettings/EditorBuildSettings.asset(modified date 2026-12-14T00:52:08.7930134Z)
+Assets/Packages/packages-lock.json(modified date 2026-12-14T00:52:16.2683146Z)
+Assets/ProjectSettings/InputManager.asset(modified date 2026-12-14T00:52:08.7382953Z)
+Assets/Logs/Editor.log(modified date 2026-12-14T00:52:17.4468781Z)
+Assets/ProjectSettings/PhysicsCoreProjectSettings2D.asset(modified date 2026-12-14T00:52:08.813081Z)
+Assets/ProjectSettings/VFXManager.asset(modified date 2026-12-14T00:52:08.8064765Z)
+Assets/ProjectSettings/MultiplayerManager.asset(modified date 2026-12-14T00:52:08.8114869Z)
+Assets/ProjectSettings/TimeManager.asset(modified date 2026-12-14T00:52:08.787503Z)
+Assets/UserSettings/Search.settings(modified date 2026-12-14T00:52:10.227766Z)
+Assets/ProjectSettings/Physics2DSettings.asset(modified date 2026-12-14T00:52:08.798415Z)
+Assets/Packages/manifest.json(modified date 2026-12-14T00:52:10.6368101Z)
+Assets/ProjectSettings/TagManager.asset(modified date 2026-12-14T00:52:08.7392615Z)
+Refreshing native plugins compatible for Editor in 2.12 ms, found 3 plugins.
+Asset Pipeline Refresh (id=ef3ef71fc725fa04a8ce7930a1a7a945): Total: 0.195 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Request Asset Garbage Collect because used heap size increased from 2.1 MB to 0.52 GB, exceeding the threshold of 256.0 MB.
+Created GICache directory at C:/Users/andal/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.064s, timestamps: [11.064 - 11.128]
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4728 unused Assets / (6.9 MB). Loaded Objects now: 6684.
+Memory consumption went from 0.53 GB to 0.52 GB.
+Total: 19.116700 ms (FindLiveObjects: 1.262700 ms CreateObjectMapping: 0.427700 ms MarkObjects: 15.216700 ms  DeleteObjects: 1.712100 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "gm5punJ4"... (expires: 2026-12-14T02:06:45Z)
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received '0825b19c-2be7-4116-94e7-2591c2d563b1'.
+[Licensing::Client] Successfully resolved entitlement details
+TrimDiskCacheJob: Current cache size 0mb
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Asset Pipeline Refresh (id=abdb8072df656a242b0741043e03d5f2): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Starting new worker id: 1 with log in C:/Users/andal/Workshop 1/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 05fd6b783af43bc488056570ebc34d58 - Path: Assets/Assets/Materials/tile_nebula_green_dff 1.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4b0c76416fe7d6295a59a4128bf79f94') in 0.1514372 seconds
+Starting new worker id: 2 with log in C:/Users/andal/Workshop 1/Logs/AssetImportWorkerHW2.log
+[Worker0] Imported GUID: 1f9353629defb3c40afed84fae62d605 - Path: Assets/ProjectSettings/AudioManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '908fff20bc9f839d4c7def57cf44d585') in 0.0163678 seconds
+[Worker0] Imported GUID: 63fbf5e23499c674c886703d4803604c - Path: Assets/ProjectSettings/QualitySettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c279dff30b661e4f9a6f8cfdf52bb943') in 0.0136006 seconds
+[Worker0] Imported GUID: 8595138ae3d6e474c9348ad60d1c8291 - Path: Assets/ProjectSettings/UnityConnectSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fdc2367d94eb6e2501f771464d714d69') in 0.0158406 seconds
+[Worker0] Imported GUID: 2c0108afadbd4b9439222245ea58e52b - Path: Assets/UserSettings/Search.settings - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9912b6bf5061d2f9acc43616f96c6626') in 0.0160059 seconds
+[Worker0] Imported GUID: de1ba4e29dc945c4899bd476572117fe - Path: Assets/Packages/packages-lock.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ae374b97dca2ee8c16469c47404dbcd7') in 0.0125291 seconds
+[Worker0] Imported GUID: 223164588e2cd6440b2132b53bd660ca - Path: Assets/ProjectSettings - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4c622c52d8839ba2cb73f16f85645da1') in 0.0169709 seconds
+[Worker0] Imported GUID: 71be54fe0641b6442adf95ba29b9cb05 - Path: Assets/ProjectSettings/ProjectVersion.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '36ccfd78247e35c5fa04fad691736c68') in 0.0144205 seconds
+[Worker0] Imported GUID: 65f3f1daa89491d42bf3d5dd93ed6b99 - Path: Assets/Logs/Packages-Update.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2cfe3bf82148016191c912991c8dfb09') in 0.0123807 seconds
+[Worker0] Imported GUID: d41cd7db025006243a6253b38632feeb - Path: Assets/Packages/manifest.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2a4fc413e59178b0a1bddfe0d48bf843') in 0.0120423 seconds
+[Worker0] Imported GUID: 0e1461f7f46a59e48be0efca0c1cf8ad - Path: Assets/ProjectSettings/GraphicsSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '07898ea0d71734cf09ec87671ad1c660') in 0.013218 seconds
+[Worker0] Imported GUID: 04ec03f717a53784f938063965f98dcd - Path: Assets/ProjectSettings/TagManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0f5f493a0e866e816169843a207e1a74') in 0.0169497 seconds
+[Worker0] Imported GUID: 5fa50448e43b2d843a90bd44dd5464c5 - Path: Assets/ProjectSettings/NavMeshAreas.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5edf9d13063f8bc69e5e8cc3b4dddfd7') in 0.013184 seconds
+[Worker0] Imported GUID: 443e3e4cfb75e4d44a6be4b8d0244a72 - Path: Assets/ProjectSettings/Physics2DSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '718d96ab492e1b252de9d9f9af341253') in 0.0140699 seconds
+[Worker0] Imported GUID: 02b756421c4fe2345bc64fba6db09ad6 - Path: Assets/ProjectSettings/ProjectSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '58da624af4cbb5c5531d7a90fedd1198') in 0.014154 seconds
+[Worker0] Imported GUID: 5df93ccf82268aa45850c4e2c968f881 - Path: Assets/Logs/UDS-Service.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9b1e8c73d0be80c8fc46b883017b80cd') in 0.014895 seconds
+[Worker0] Imported GUID: aa3a6973540e4d240850ad85503c9ac8 - Path: Assets/ProjectSettings/DynamicsManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '052db99923694a818919ff1f669c3371') in 0.0175306 seconds
+[Worker0] Imported GUID: 2375de843171004498d66507ff882857 - Path: Assets/ProjectSettings/MemorySettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '13efb35b2efd71eda1c19efe8c541131') in 0.0137068 seconds
+[Worker0] Imported GUID: 43f6654d987ea904598d624763c23003 - Path: Assets/Temp - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd137cf0b3fffb1fd9ea3e126f12b9542') in 0.0130568 seconds
+[Worker0] Imported GUID: e27269cf6e1e5b541968d5eb5828eecf - Path: Assets/Assets/Materials/tile_nebula_green_dff 2.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '55cdd28b5f3929948de49f098ba95e3a') in 0.0183875 seconds
+[Worker0] Imported GUID: 00283d7f718b6ea458af7ac7a23fed65 - Path: Assets/Settings/Build Profiles/Web.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b2dba4e07c0459b1f1278aeda64f05db') in 0.1149239 seconds
+[Worker0] Imported GUID: f54b156c86999754ba293abfbb3ea362 - Path: Assets/ProjectSettings/EditorSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '64617ad7edba29ec948373366c5c730b') in 0.0134701 seconds
+[Worker0] Imported GUID: 0bb8f8dd38495354c89e66be715c04aa - Path: Assets/Logs/Editor-UDS.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a2ea2c06d71e95dcf47c13090fb993c4') in 0.0146439 seconds
+[Worker0] Imported GUID: c0bd2624904a13b4393302b7d795e662 - Path: Assets/ProjectSettings/PhysicsCoreProjectSettings2D.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a59859fd1804dfec59be222add313448') in 0.0125648 seconds
+[Worker0] Imported GUID: 61fb46f002d32a74fb1e4043c40268ce - Path: Assets/ProjectSettings/PresetManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'efb676cfbe32c6a55874c14914da4f0a') in 0.0125797 seconds
+[Worker0] Imported GUID: 27c410fe3574def41b875ac5dd024051 - Path: Assets/Logs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd7c7583c0d49eb4a1c83679952d340d7') in 0.0140971 seconds
+[Worker0] Imported GUID: 6ab0dcfb9730a7e4c944f8ab60880ba6 - Path: Assets/workshop1.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9583f32b2b01094dfeb62117a0846c15') in 0.011869 seconds
+[Worker0] Imported GUID: 57b61aa1f94cd5142b949d3488c32260 - Path: Assets/Packages - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '21293125e2bc516c19bc6397d66d69a7') in 0.0128572 seconds
+[Worker0] Imported GUID: baf9742e930c05f4fb693530fbf01229 - Path: Assets/Logs/Editor.log - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '516ee67a55ae61461ac4654b38e63552') in 0.0134325 seconds
+[Worker0] Imported GUID: a133c9419d652064c9faf622ab78cea3 - Path: Assets/ProjectSettings/EditorBuildSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'db5cfeec0b510959b97bc0fa70db98dd') in 0.0124271 seconds
+[Worker0] Imported GUID: 239f12c47090e6645ae82ccec4eccf06 - Path: Assets/workshop2.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f7b1b7fc21ac3dc421381e528682bc1c') in 0.013387 seconds
+[Worker0] Imported GUID: b8edc9df17d30264d991a2d560e51997 - Path: Assets/ProjectSettings/MultiplayerManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '00f4b5741c949688f853c1028b72e2bc') in 0.014569 seconds
+[Worker0] Imported GUID: 956f73ddbc0e90a4f93fc1d3c6ff4762 - Path: Assets/ProjectSettings/VFXManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fc5f0aed526bcf44374030971eb66832') in 0.0149107 seconds
+[Worker0] Imported GUID: 75fb7e94f2cc8d4418e14ecaa08b3bdf - Path: Assets/UserSettings/EditorUserSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5e43b0840e3d5e6192a18fa95856e6a9') in 0.0125995 seconds
+[Worker0] Imported GUID: ace02c97d2732aa40aa0b52ae530625f - Path: Assets/ProjectSettings/ClusterInputManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e0d7068bcaad43d7532133da17c98233') in 0.0137003 seconds
+[Worker0] Imported GUID: e6766d2977cc80844be19c18b1708d0a - Path: Assets/ProjectSettings/TimeManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1c9c843d882c66a6a8c0a289217bbccd') in 0.0142068 seconds
+[Worker0] Imported GUID: 164c1a9a274f83046befdb56857dd734 - Path: Assets/UserSettings - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6b4fadf52880dbf15eddcd27d6e77b08') in 0.0139791 seconds
+[Worker0] Imported GUID: cb07e1475b9d8be49ad1b06d8f47f3ec - Path: Assets/ProjectSettings/VersionControlSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '17bf06f18d1f07c372be82d129e47fec') in 0.0126985 seconds
+[Worker0] Imported GUID: 8e6877bc4b699ce4dbc3047ff8cd9fb5 - Path: Assets/ProjectSettings/InputManager.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8e2d87d6f7c53eb0b7f326e39739bafb') in 0.0125011 seconds
+Worker ready: AssetImportWorkerHW1 1
+Worker ready: AssetImportWorkerHW2 2
+MonoPathRemapper: Attempts to remap: 29922; Successful remaps: 14760
+Serialized file version minimum: 23, current 23
+[LAYOUT] About to save layout C:\Users\andal\Workshop 1\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/andal/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '4c4863529adc9ac14970731e8a5da60e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=e27b047e3559935d81d11e8d5dd7411e StaticDependenciesID=a4661aca7a2be7b6d5e28438e344ffeb 
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+Importing 'GUID: c0442433ebbd1994abb033c582358841 - Path: Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e' with importer (DefaultImporter)
+Imported 'GUID: c0442433ebbd1994abb033c582358841' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(5)
+Message: Build asset version error: assets/temp/fstimeget-d092714bbcd396b4dbf38eb57494819e does not exit in SourceAssetDB
+An infinite import loop has been detected. The following Assets were imported multiple times, but no changes to them have been detected. Please check if any custom code is trying to import them:
+Assets/ProjectSettings/QualitySettings.asset(modified date 2026-12-14T00:52:08.791008Z)
+Assets/ProjectSettings/AudioManager.asset(modified date 2026-12-14T00:52:08.7859739Z)
+Assets/ProjectSettings/ProjectVersion.txt(modified date 2026-12-14T00:51:56.5038176Z)
+Assets/Logs/Editor-UDS.log(modified date 2026-12-14T00:52:08.6673577Z)
+Assets/UserSettings/EditorUserSettings.asset(modified date 2026-12-14T00:52:08.8231509Z)
+Assets/ProjectSettings/MemorySettings.asset(modified date 2026-12-14T00:52:08.8104853Z)
+Assets/ProjectSettings/DynamicsManager.asset(modified date 2026-12-14T00:52:08.7895015Z)
+Assets/ProjectSettings/VersionControlSettings.asset(modified date 2026-12-14T00:52:08.8084844Z)
+Assets/Logs/Packages-Update.log(modified date 2026-12-14T00:52:10.6585009Z)
+Assets/ProjectSettings/ClusterInputManager.asset(modified date 2026-12-14T00:52:08.8034431Z)
+Assets/ProjectSettings/ProjectSettings.asset(modified date 2026-12-14T00:52:08.8485252Z)
+Assets/ProjectSettings/GraphicsSettings.asset(modified date 2026-12-14T00:52:10.6055705Z)
+Assets/ProjectSettings/EditorSettings.asset(modified date 2026-12-14T00:52:08.7950475Z)
+Assets/Temp/FSTimeGet-d092714bbcd396b4dbf38eb57494819e(modified date 2026-12-14T00:52:16.3853079Z)
+Assets/ProjectSettings/NavMeshAreas.asset(modified date 2026-12-14T00:52:08.7964068Z)
+Assets/ProjectSettings/PresetManager.asset(modified date 2026-12-14T00:52:08.8049557Z)
+Assets/Temp/UnityLockfile(modified date 2026-12-14T00:51:56.1611415Z)
+Assets/ProjectSettings/UnityConnectSettings.asset(modified date 2026-12-14T00:52:08.8019207Z)
+Assets/Logs/UDS-Service.log(modified date 2026-12-14T00:52:08.7017624Z)
+Assets/ProjectSettings/EditorBuildSettings.asset(modified date 2026-12-14T00:52:08.7930134Z)
+Assets/Packages/packages-lock.json(modified date 2026-12-14T00:52:16.2683146Z)
+Assets/ProjectSettings/InputManager.asset(modified date 2026-12-14T00:52:08.7382953Z)
+Assets/Logs/Editor.log(modified date 2026-12-14T00:52:17.4468781Z)
+Assets/ProjectSettings/PhysicsCoreProjectSettings2D.asset(modified date 2026-12-14T00:52:08.813081Z)
+Assets/ProjectSettings/VFXManager.asset(modified date 2026-12-14T00:52:08.8064765Z)
+Assets/ProjectSettings/MultiplayerManager.asset(modified date 2026-12-14T00:52:08.8114869Z)
+Assets/ProjectSettings/TimeManager.asset(modified date 2026-12-14T00:52:08.787503Z)
+Assets/UserSettings/Search.settings(modified date 2026-12-14T00:52:10.227766Z)
+Assets/ProjectSettings/Physics2DSettings.asset(modified date 2026-12-14T00:52:08.798415Z)
+Assets/Packages/manifest.json(modified date 2026-12-14T00:52:10.6368101Z)
+Assets/ProjectSettings/TagManager.asset(modified date 2026-12-14T00:52:08.7392615Z)
+Asset Pipeline Refresh (id=7e2b9349e9b910045b4d2f2716c20edd): Total: 0.138 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-andal-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-andal channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000001B7C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000001F8C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000001B7C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000001F8C, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4824
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797209900746,"processId":22188,"allocatedMemory":16758558,"memoryLabels":[{"Default":195991},{"Permanent":15516},{"NewDelete":69977},{"Thread":4205600},{"Manager":819648},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":869158},{"Material":132},{"GfxDevice":62824},{"Animation":952},{"Audio":1272},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":189848},{"Input":45280},{"JobScheduler":264},{"TextLib":23005},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1304360},{"BaseObject":48976},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":4424},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":623290},{"StaticString":3808},{"Utility":2674458},{"Curl":48},{"PoolAlloc":2312},{"AI":80},{"TypeTree":17269},{"ScriptManager":12688},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7584},{"WebRequest":9626},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":540},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":592},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14536},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":466151},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4520039},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36965},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3602},{"Windowing":456},{"Licensing":840},{"AssetReference":32},{"IPCStream":32}]}
